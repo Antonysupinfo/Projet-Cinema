@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinéAnto - Recherche</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CinéAnto</h1>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="search.html">Rechercher un film</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Rechercher un film</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Nom du film..."
+            aria-label="Rechercher un film"
+        >
+
+        <section id="films">
+          
+        </section>
+
+        <button id="loadMore">Charger plus</button>
+    </main>
+
+    <script type="module" src="javascript/search.js"></script>
+
+</body>
+</html>
